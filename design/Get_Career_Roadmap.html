@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Get Career Roadmap — TradePath</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="09d9ee0248a0f9ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006B5F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2DD4BF',
+        'light-on-primary-container': '#00574D',
+        'light-secondary': '#34675F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B5EADF',
+        'light-on-secondary-container': '#396B63',
+        'light-tertiary': '#8D4F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFAC5A',
+        'light-on-tertiary-container': '#744000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF8',
+        'light-on-background': '#161D1B',
+        'light-surface': '#F4FBF8',
+        'light-surface-container-low': '#EEF5F2',
+        'light-surface-container': '#E8EFEC',
+        'light-surface-container-high': '#E2EAE7',
+        'light-on-surface': '#161D1B',
+        'light-on-surface-variant': '#3C4A46',
+        'light-outline': '#6B7A76',
+        'light-outline-variant': '#BACAC5',
+        'dark-primary': '#57F1DB',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#2DD4BF',
+        'dark-on-primary-container': '#00574D',
+        'dark-secondary': '#9CD1C6',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#1A4F47',
+        'dark-on-secondary-container': '#8BBFB5',
+        'dark-tertiary': '#FFD1AA',
+        'dark-on-tertiary': '#4B2800',
+        'dark-tertiary-container': '#FFAC5A',
+        'dark-on-tertiary-container': '#744000',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1513',
+        'dark-on-background': '#DDE4E1',
+        'dark-surface': '#0E1513',
+        'dark-surface-container-low': '#161D1B',
+        'dark-surface-container': '#1A211F',
+        'dark-surface-container-high': '#242B2A',
+        'dark-on-surface': '#DDE4E1',
+        'dark-on-surface-variant': '#BACAC5',
+        'dark-outline': '#859490',
+        'dark-outline-variant': '#3C4A46',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="relative min-h-screen flex flex-col items-center px-gutter-md py-gutter-xl md:px-page-margin md:py-section overflow-hidden">
+    <!-- Minimalist Geometric Background -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 text-light-outline-variant dark:text-dark-outline-variant">
+      <svg class="w-full h-full opacity-35" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="draft-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+            <path d="M 64 0 L 0 0 0 64" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.45"></path>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#draft-grid)"></rect>
+        <circle cx="88%" cy="16%" r="180" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.5"></circle>
+        <circle cx="88%" cy="16%" r="120" fill="none" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 6" opacity="0.4"></circle>
+        <path d="M 6% 84% L 18% 84% L 18% 72% L 30% 72%" fill="none" stroke="currentColor" stroke-width="1" opacity="0.55"></path>
+        <circle cx="30%" cy="72%" r="3" fill="currentColor" opacity="0.6"></circle>
+      </svg>
+    </div>
+
+    <main class="relative z-10 w-full max-w-[680px] flex flex-col gap-gutter-xl">
+      <!-- Linear Back Navigation -->
+      <div>
+        <a href="../starting-input/StartingInput.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:text-light-on-surface dark:hover:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+          <span data-design-text-token="label-lg">Back to Input</span>
+        </a>
+      </div>
+
+      <!-- Page Header + Full Roadmap Description -->
+      <header class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary uppercase">Career Roadmap • 12 Weeks Total</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+          From Warehouse Associate to Facilities &amp; Automation Tech
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+          This 12-week path builds directly on your 3 years of distribution center experience. By locking in your safety credential first, adding WMS exception handling, and completing entry-level conveyor maintenance training, you qualify for higher-stability technical and supervisory roles without leaving the workforce.
+        </p>
+      </header>
+
+      <!-- Sequential Milestone Timeline -->
+      <section aria-label="Roadmap steps" class="flex flex-col gap-gutter-md">
+        <!-- Step 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">STEP 1 • SKILL TO LEARN NEXT</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">OSHA 10-Hour &amp; Formal Forklift Verification</h2>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container shrink-0 tabular-nums">2 Weeks</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Convert your daily floor safety and equipment hours into recognized paperwork through an accredited online OSHA 10 course and employer-signed truck evaluation.
+          </p>
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary dark:text-dark-tertiary">VENUES &amp; OPPORTUNITIES UNLOCKED</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              Unionized distribution hubs, cold-chain logistics centers, and Tier-1 manufacturing receiving docks.
+            </p>
+          </div>
+        </article>
+
+        <!-- Step 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">STEP 2 • SYSTEM FLUENCY</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">WMS Exception Handling &amp; MSSC CLT Exam</h2>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container shrink-0 tabular-nums">4 Weeks</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Learn inventory reconciliation, dock scheduling, and discrepancy reporting alongside the Certified Logistics Technician (CLT) study modules.
+          </p>
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary dark:text-dark-tertiary">VENUES &amp; OPPORTUNITIES UNLOCKED</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              Inventory Control Specialist roles, Shift Lead positions, and employer-sponsored tuition programs.
+            </p>
+          </div>
+        </article>
+
+        <!-- Step 3 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+          <header class="flex items-start justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary">STEP 3 • TECHNICAL TRANSITION</span>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface">Preventive Conveyor &amp; Electro-Mechanical Basics</h2>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container dark:bg-dark-secondary-container text-light-on-secondary-container dark:text-dark-on-secondary-container shrink-0 tabular-nums">6 Weeks</span>
+          </header>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty">
+            Complete a community college or trade-board short course covering LOTO procedures, photo-eye sensors, motor drives, and belt alignment.
+          </p>
+          <div class="pt-gutter-sm border-t border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-tertiary dark:text-dark-tertiary">VENUES &amp; OPPORTUNITIES UNLOCKED</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface dark:text-dark-on-surface">
+              Paid Facilities Maintenance Apprenticeships, Automated Fulfillment Tech I, and Industrial Mechanics tracks.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

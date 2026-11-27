@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TradePath — Career Assistance</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="09d9ee0248a0f9ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#006B5F',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2DD4BF',
+        'light-on-primary-container': '#00574D',
+        'light-secondary': '#34675F',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#B5EADF',
+        'light-on-secondary-container': '#396B63',
+        'light-tertiary': '#8D4F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFAC5A',
+        'light-on-tertiary-container': '#744000',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F4FBF8',
+        'light-on-background': '#161D1B',
+        'light-surface': '#F4FBF8',
+        'light-surface-container-low': '#EEF5F2',
+        'light-surface-container': '#E8EFEC',
+        'light-surface-container-high': '#E2EAE7',
+        'light-on-surface': '#161D1B',
+        'light-on-surface-variant': '#3C4A46',
+        'light-outline': '#6B7A76',
+        'light-outline-variant': '#BACAC5',
+        'dark-primary': '#57F1DB',
+        'dark-on-primary': '#003731',
+        'dark-primary-container': '#2DD4BF',
+        'dark-on-primary-container': '#00574D',
+        'dark-secondary': '#9CD1C6',
+        'dark-on-secondary': '#003731',
+        'dark-secondary-container': '#1A4F47',
+        'dark-on-secondary-container': '#8BBFB5',
+        'dark-tertiary': '#FFD1AA',
+        'dark-on-tertiary': '#4B2800',
+        'dark-tertiary-container': '#FFAC5A',
+        'dark-on-tertiary-container': '#744000',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0E1513',
+        'dark-on-background': '#DDE4E1',
+        'dark-surface': '#0E1513',
+        'dark-surface-container-low': '#161D1B',
+        'dark-surface-container': '#1A211F',
+        'dark-surface-container-high': '#242B2A',
+        'dark-on-surface': '#DDE4E1',
+        'dark-on-surface-variant': '#BACAC5',
+        'dark-outline': '#859490',
+        'dark-outline-variant': '#3C4A46',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Red Hat Text"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-surface dark:text-dark-on-surface font-body antialiased">
+  <div class="relative min-h-screen flex flex-col items-center justify-center px-gutter-md py-gutter-xl md:px-page-margin md:py-section overflow-hidden">
+    <!-- Minimalist Geometric Background -->
+    <div aria-hidden="true" class="pointer-events-none fixed inset-0 text-light-outline-variant dark:text-dark-outline-variant">
+      <svg class="w-full h-full opacity-35" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="draft-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+            <path d="M 64 0 L 0 0 0 64" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.45"></path>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#draft-grid)"></rect>
+        <circle cx="88%" cy="16%" r="180" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.5"></circle>
+        <circle cx="88%" cy="16%" r="120" fill="none" stroke="currentColor" stroke-width="0.8" stroke-dasharray="4 6" opacity="0.4"></circle>
+        <path d="M 6% 84% L 18% 84% L 18% 72% L 30% 72%" fill="none" stroke="currentColor" stroke-width="1" opacity="0.55"></path>
+        <circle cx="30%" cy="72%" r="3" fill="currentColor" opacity="0.6"></circle>
+      </svg>
+    </div>
+
+    <main class="relative z-10 w-full max-w-[680px] flex flex-col gap-gutter-xl">
+      <!-- Minimal Header -->
+      <header class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary dark:text-dark-primary uppercase">TradePath</span>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance">
+          Map your next step at work
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant max-w-prose text-pretty">
+          Speak or type your skills, current job, and experience. No account or personal details needed.
+        </p>
+      </header>
+
+      <!-- Voice-Based Input Bar (Optional, Prominent on Starting Page) -->
+      <section aria-label="Voice input" class="flex items-center justify-between gap-gutter-md p-gutter-md rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+        <div class="flex items-center gap-gutter-md">
+          <button id="global-voice-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Speak all details by voice" aria-pressed="false" class="inline-flex items-center justify-center w-11 h-11 shrink-0 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+            <span id="global-voice-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">mic</span>
+          </button>
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Speak your background</span>
+            <span id="voice-status-text" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant">Optional — tap mic to dictate, or type below</span>
+          </div>
+        </div>
+        <span id="voice-state-tag" data-design-text-token="label-sm" class="hidden sm:inline-flex font-label text-label-sm px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-high dark:bg-dark-surface-container-high text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          READY
+        </span>
+      </section>
+
+      <!-- Core Inputs (Text Always Available + Inline Voice Toggles) -->
+      <form id="career-input-form" class="flex flex-col gap-gutter-lg" onsubmit="return false;">
+        <!-- Skill Set -->
+        <div data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-sm w-full">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label for="skills-input" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Skill Set</label>
+            <button type="button" data-voice-target="skills-input" aria-label="Dictate skill set" class="voice-field-btn inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary rounded-sm px-gutter-xs">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mic</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Voice</span>
+            </button>
+          </div>
+          <textarea id="skills-input" rows="2" placeholder="e.g. Forklift operation, RF inventory scanning, pallet jack, basic safety checks" class="w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-md font-body text-body-lg text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none resize-none">Forklift operation, RF inventory scanning, electric pallet jack, OSHA safety basics</textarea>
+        </div>
+
+        <!-- Job Description -->
+        <div data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-sm w-full">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label for="job-input" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Job Description</label>
+            <button type="button" data-voice-target="job-input" aria-label="Dictate job description" class="voice-field-btn inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary rounded-sm px-gutter-xs">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mic</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Voice</span>
+            </button>
+          </div>
+          <textarea id="job-input" rows="2" placeholder="e.g. Warehouse associate handling inbound receiving, staging, and order picking" class="w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-md font-body text-body-lg text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none resize-none">Warehouse associate handling inbound receiving, pallet staging, and cycle counts</textarea>
+        </div>
+
+        <!-- Experience -->
+        <div data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-sm w-full">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <label for="experience-input" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">Experience</label>
+            <button type="button" data-voice-target="experience-input" aria-label="Dictate experience" class="voice-field-btn inline-flex items-center gap-gutter-xs text-light-primary dark:text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary rounded-sm px-gutter-xs">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">mic</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Voice</span>
+            </button>
+          </div>
+          <input id="experience-input" type="text" placeholder="e.g. 3 years in distribution centers" value="3 years in regional distribution centers" class="w-full rounded-md bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant px-gutter-md py-gutter-md font-body text-body-lg text-light-on-surface dark:text-dark-on-surface placeholder:text-light-outline dark:placeholder:text-dark-outline focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary focus:outline-none">
+        </div>
+      </form>
+
+      <!-- Three Minimal Navigation Actions (No Extra Buttons) -->
+      <nav aria-label="Career tools" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+        <a href="../suggest-certifications/SuggestCertifications.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" onclick="saveInputs()" class="inline-flex items-center justify-center px-gutter-md py-gutter-md rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg text-center transition-colors duration-state-change ease-state-change hover:bg-light-primary-container dark:hover:bg-dark-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+          <span data-design-text-token="label-lg">Suggest Certifications</span>
+        </a>
+
+        <a href="../analyze-skill-gap/AnalyzeSkillGap.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" onclick="saveInputs()" class="inline-flex items-center justify-center px-gutter-md py-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg text-center transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+          <span data-design-text-token="label-lg">Analyze Skill Gap</span>
+        </a>
+
+        <a href="../get-career-roadmap/GetCareerRoadmap.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" onclick="saveInputs()" class="inline-flex items-center justify-center px-gutter-md py-gutter-md rounded bg-light-surface-container-low dark:bg-dark-surface-container-low text-light-on-surface dark:text-dark-on-surface border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-lg text-center transition-colors duration-state-change ease-state-change hover:bg-light-surface-container dark:hover:bg-dark-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary dark:focus-visible:outline-dark-primary">
+          <span data-design-text-token="label-lg">Get Career Roadmap</span>
+        </a>
+      </nav>
+    </main>
+  </div>
+
+  <script>
+    function saveInputs() {
+      try {
+        sessionStorage.setItem('tp_skills', document.getElementById('skills-input').value.trim());
+        sessionStorage.setItem('tp_job', document.getElementById('job-input').value.trim());
+        sessionStorage.setItem('tp_experience', document.getElementById('experience-input').value.trim());
+      } catch (e) {}
+    }
+
+    (function () {
+      var globalBtn = document.getElementById('global-voice-btn');
+      var statusText = document.getElementById('voice-status-text');
+      var stateTag = document.getElementById('voice-state-tag');
+      var isListening = false;
+      var recognition = null;
+
+      var SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+      function setListeningState(active, label) {
+        isListening = active;
+        globalBtn.setAttribute('aria-pressed', active ? 'true' : 'false');
+        if (active) {
+          statusText.textContent = label || 'Listening... speak your skills, role, and years of experience';
+          if (stateTag) stateTag.textContent = 'LISTENING';
+        } else {
+          statusText.textContent = label || 'Optional — tap mic to dictate, or type below';
+          if (stateTag) stateTag.textContent = 'READY';
+        }
+      }
+
+      function startDictation(targetId) {
+        if (SpeechRecognition) {
+          if (recognition && isListening) {
+            recognition.stop();
+            setListeningState(false);
+            return;
+          }
+          recognition = new SpeechRecognition();
+          recognition.lang = 'en-US';
+          recognition.interimResults = false;
+          recognition.maxAlternatives = 1;
+          setListeningState(true);
+
+          recognition.onresult = function (event) {
+            var transcript = event.results[0][0].transcript;
+            if (targetId) {
+              document.getElementById(targetId).value = transcript;
+            } else {
+              document.getElementById('skills-input').value = transcript;
+            }
+            saveInputs();
+            setListeningState(false, 'Captured by voice — review or edit below');
+          };
+
+          recognition.onerror = function () {
+            setListeningState(false, 'Microphone unavailable — type your details below');
+          };
+
+          recognition.onend = function () {
+            if (isListening) setListeningState(false);
+          };
+
+          recognition.start();
+        } else {
+          // Graceful feedback when browser SpeechRecognition is not available
+          setListeningState(!isListening, isListening ? 'Optional — tap mic to dictate, or type below' : 'Voice capture ready — speak or edit text below');
+        }
+      }
+
+      globalBtn.addEventListener('click', function () {
+        startDictation(null);
+      });
+
+      document.querySelectorAll('.voice-field-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          startDictation(btn.getAttribute('data-voice-target'));
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

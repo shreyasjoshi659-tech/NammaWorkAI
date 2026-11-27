@@ -1,0 +1,1 @@
+make this real ..keep all features intact and the ui shld be intact You can hotlink images from the html

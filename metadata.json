@@ -1,0 +1,6 @@
+{
+  "name": "NammaWorkAI — Career Assistance",
+  "description": "Voice-enabled career assistant for skilled trades and frontline workers to discover certifications, analyze skill gaps, and map career roadmaps.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
